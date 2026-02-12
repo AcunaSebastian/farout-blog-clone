@@ -22,7 +22,7 @@ export default function ListCardItem({item}:Props){
         src={item.image}
       /> </div>
       <div className="flex flex-col gap-1">
-        <p className="font-light text-sm text-gray-600">{item.category}</p>
+        <p className="font-light text-sm text-gray-600 uppercase">{item.category}</p>
         <h2 className="text-lg font-bold">{item.title}</h2>
         <p className="text-sm text-gray-500">{item.content}</p>
         <span className="flex-1"></span>

@@ -2,10 +2,13 @@ import Header from "@/app/ui/header";
 import Image from "next/image";
 import Link from "next/link";
 import ArticleCard from "./ui/home/article-card";
-import { title } from "process";
 import ListCardItem from "./ui/home/list-card-item";
+import { ChevronRightIcon } from "@heroicons/react/24/outline";
 
 
+
+// Forzar Server-Side Rendering: renderiza en cada petición en lugar de en build time
+export const dynamic = 'force-static';
 
 const asideItems = [{
   image: '/articulo_header_1.jpg',
@@ -81,7 +84,7 @@ export default function Home() {
           cover story | dry cleaning{" "}
         </Link>
       </section>
-      <section className="flex px-24 mt-20 gap-10 max-w-[1250px] mx-auto">
+      <section className="flex px-24 mt-20 pb-4 gap-10 max-w-[1250px] mx-auto">
         <section className="max-w-[70%]">
 
           <article>
@@ -144,6 +147,35 @@ export default function Home() {
           </div>
         </aside>
       </section>
+      <footer className="pt-12 bg-black text-white h-56">
+        <div className="flex gap-36  mx-auto max-w-[1250px]  px-24 justify-around items-center ">
+        <div className="-ml-10">
+        <Image
+                className="" 
+                alt="logo"
+                width={300}
+                height={200}
+                src={"/homepage-logo.svg"}
+              />
+        </div>
+        <div className="flex-1">
+          <ol className="uppercase *:border-b *:border-gray-600 ">
+            <li><div className="flex gap-1"><ChevronRightIcon width={10}/><span>jobs / carrers</span></div></li>
+            <li><div className="flex gap-1"><ChevronRightIcon width={10}/><span>Privacy policy</span></div></li>
+            <li><div className="flex gap-1"><ChevronRightIcon width={10}/><span>editorial policy</span></div></li>
+            <li><div className="flex gap-1"><ChevronRightIcon width={10}/><span>contact us</span></div></li>
+            <li><div className="flex gap-1"><ChevronRightIcon width={10}/><span>privacy settings</span></div></li>
+          </ol>
+        </div>
+        <div>
+          <div className="flex gap-2">
+               
+          </div>
+          <p className="font-bold text-lg">© 2025 Far Out Magazine</p>
+        </div>
+        </div>
+        
+      </footer>
     </main>
   );
 }
