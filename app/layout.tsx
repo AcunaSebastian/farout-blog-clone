@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-//@ts-expect-error no types
 import "./globals.css";
 import { gabarito } from "./ui/fonts";
 

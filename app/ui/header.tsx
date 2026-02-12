@@ -9,7 +9,8 @@ import Image from "next/image";
 
 export default function Header() {
   return (
-    <header className="flex text-yellow-50 items-center justify-between border-b-yellow-50 border-b py-1 px-36">
+    <header className=" text-yellow-50  border-b-yellow-50 border-b ">
+      <div className="flex items-center justify-between py-1 px-24  max-w-[1250px] mx-auto">
       <div className="flex gap-6 items-center">
         <Bars3Icon className="h-10 w-10 text-yellow-50" />
         <MagnifyingGlassIcon className="h-9 w-9 text-yellow-50" />
@@ -39,6 +40,8 @@ export default function Header() {
         </div>
         <div></div>
       </div>
+      </div>
+      
     </header>
   );
 }
